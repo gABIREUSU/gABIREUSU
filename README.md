@@ -1,90 +1,38 @@
-## Olá eu sou o Gabriel👋
-*Desenvolvedor FullStack*
+```text
+gabriel@lucy:~$ ssh gabireusu
+Last login: 02:13 — madrugada, como sempre / late night, as usual
 
-- 🔭 Hoje trabalho com manutenção de computadores
-- 🌱 Atualmente estou estudando Java, C e C++
-- 🤔 Pronomes: Ele/Dele
+          _    ____ ___ ____  _____ _   _ ____  _   _
+  __ _   / \  | __ )_ _|  _ \| ____| | | / ___|| | | |
+ / _` | / _ \ |  _ \| || |_) |  _| | | | \___ \| | | |
+| (_| |/ ___ \| |_) | ||  _ <| |___| |_| |___) | |_| |
+ \__, /_/   \_\____/___|_| \_\_____|\___/|____/ \___/
+ |___/
 
----
+gabriel@gabireusu
+───────────────────────────────────────────────────────────
+ user ........ Gabriel
+ role ........ Java backend dev · setor público / public sector
+ study ....... Ciência da Computação @ FUMEC
+ os .......... Fedora Workstation + GNOME
+ shell ....... ssh + tmux, sempre / always
+ stack ....... Java · Spring Boot · ZK · C · Docker
+ side quests . homelab · IA local · impressão 3D · hardware
+───────────────────────────────────────────────────────────
 
-### 🤖 Linguagens e Tecnologias
+gabriel@gabireusu:~$ systemctl --user status projects
+ ● julia-compiler    active (running)   # compilador em C p/ Julia, fase léxica
+ ● rpg-companion     active (running)   # app de mesa em Node + Socket.io
+ ~ kali-assistant    activating         # assistente local: Whisper + Piper
+ ~ homelab-rack      activating         # rack 19" com baias impressas em 3D
+ ○ nas-build         inactive (planned) # 7x SAS 2TB + LSI 9211-8i
+ ✗ proxmox           failed             # AMD reset bug. RIP.
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="C" 
-    title="C"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/npm/@programming-languages-logos/c@0.0.3/c_64x64.png" 
-/>
-<img 
-    align="left" 
-    alt="C++" 
-    title="C++"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/npm/@programming-languages-logos/cpp@0.0.2/cpp_64x64.png" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
+gabriel@gabireusu:~$ cat /etc/motd
+ PT  Backend em Java; o resto eu monto, soldo ou compilo.
+ EN  Java on the backend; everything else I build, solder or compile.
 
-<br/>
-<br/>
+gabriel@gabireusu:~$ █
+```
 
-### 📊 Estatísticas
-
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=gABIREUSU&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=gABIREUSU&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-
-</p>
+<sub>`●` rodando / running &nbsp; `~` subindo / starting &nbsp; `○` planejado / planned &nbsp; `✗` aposentado com honras / retired with honors</sub>
